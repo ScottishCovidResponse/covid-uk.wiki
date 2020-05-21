@@ -8,6 +8,6 @@ Through examination of the contained files within the repository the following d
 
 # Parameters
 
-|**Parameter**|**Description**|**Value**|**Source**|**Comments*|
+|**Parameter**|**Description**|**Value**|**Source**|**Comments**|
 |---|---|---|---|---|
 | | | | |
