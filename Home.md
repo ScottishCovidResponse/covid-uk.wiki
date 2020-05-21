@@ -12,7 +12,7 @@ Through examination of the contained files within the repository the following d
 |:---:|---|---|---|---|
 |<img src="https://render.githubusercontent.com/render/math?math=d_E"> | Latent period | ![\Gamma(\mu=4.0,k=4)](https://render.githubusercontent.com/render/math?math=%5CGamma(%5Cmu%3D4.0%2Ck%3D4)) | [2][3][4] | Stated in Table S1 in Paper [1] | 
 |<img src="https://render.githubusercontent.com/render/math?math=d_P"> | Pre-Clinical Infectiousness Duration | ![\Gamma(\mu=1.5,k=4)](https://render.githubusercontent.com/render/math?math=%5CGamma(%5Cmu%3D1.5%2Ck%3D4)) | [5] | Stated in Table S1 in Paper [1] |
-|<img src="https://render.githubusercontent.com/render/math?math=d_C"> | Clinical Infectiousness Duration | ![\Gamma(\mu=3.5,k=4)](https://render.githubusercontent.com/render/math?math=%5CGamma(%5Cmu%3D3.5%2Ck%3D4)) or 1 | [2][3][4] | Stated in Table S1 in Paper [1] |
+|<img src="https://render.githubusercontent.com/render/math?math=d_C"> | Clinical Infectiousness Duration | ![\Gamma(\mu=3.5,k=4)](https://render.githubusercontent.com/render/math?math=%5CGamma(%5Cmu%3D3.5%2Ck%3D4)) | [2][3][4] | Stated in Table S1 in Paper [1] |
 |<img src="https://render.githubusercontent.com/render/math?math=d_S"> | Subclinical Infectiousness Duration | ![\Gamma(\mu=5.0,k=4)](https://render.githubusercontent.com/render/math?math=%5CGamma(%5Cmu%3D5.0%2Ck%3D4)) | [1] | _"Assumed to be the same duration as total infectious period for clinical cases, including preclinical transmission"_ |
 |<img src="https://render.githubusercontent.com/render/math?math=d_H"> | Hospitalization | 1 | - | Hospitalization Ignored |
 | ![f](https://render.githubusercontent.com/render/math?math=f) | Relative infectiousness of subclinical cases | 50% | [1] | Assumed |
