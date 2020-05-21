@@ -8,6 +8,12 @@ Through examination of the contained files within the repository the following d
 
 # Parameters
 
+## Issues
+
+* The amount of time a given individual spends in states <img src="https://render.githubusercontent.com/render/math?math=E">, <img src="https://render.githubusercontent.com/render/math?math=I_P"> , <img src="https://render.githubusercontent.com/render/math?math=I_C"> , or <img src="https://render.githubusercontent.com/render/math?math=I_S"> is drawn from distributions <img src="https://render.githubusercontent.com/render/math?math=d_E">, <img src="https://render.githubusercontent.com/render/math?math=d_P">,<img src="https://render.githubusercontent.com/render/math?math=d_C"> or <img src="https://render.githubusercontent.com/render/math?math=d_S">, respectively. However the code refers to variables `dE`, `dIp`, `dIa` and `dIs`. `dIa` is unknown and not described in the paper, also the definition of these variables appears to not match the paper. 
+
+## Parameter Table
+
 |**Parameter**|**Description**|**Value**|**Source**|**Comments**|
 |:---:|---|---|---|---|
 |<img src="https://render.githubusercontent.com/render/math?math=d_E"> | Latent period | ![\Gamma(\mu=4.0,k=4)](https://render.githubusercontent.com/render/math?math=%5CGamma(%5Cmu%3D4.0%2Ck%3D4)) | [2][3][4] | Stated in Table S1 in Paper [1] | 
