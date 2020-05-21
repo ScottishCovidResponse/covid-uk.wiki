@@ -10,10 +10,13 @@ Through examination of the contained files within the repository the following d
 
 |**Parameter**|**Description**|**Value**|**Source**|**Comments**|
 |:---:|---|---|---|---|
-|<img src="https://render.githubusercontent.com/render/math?math=d_E"> | Latent period | ![\Gamma(\mu=4.0,k=4)](https://render.githubusercontent.com/render/math?math=%5CGamma(%5Cmu%3D4.0%2Ck%3D4)) | [2][3] | Stated in Table S1 in Paper [1] | 
-|<img src="https://render.githubusercontent.com/render/math?math=d_P"> | Pre-Clinical Infectiousness Duration | ![\Gamma(\mu=1.5,k=4)](https://render.githubusercontent.com/render/math?math=%5CGamma(%5Cmu%3D1.5%2Ck%3D4)) | X | Stated in Table S1 in Paper [1] |
-|<img src="https://render.githubusercontent.com/render/math?math=d_C"> | Clinical Infectiousness Duration | ![\Gamma(\mu=3.5,k=4)](https://render.githubusercontent.com/render/math?math=%5CGamma(%5Cmu%3D3.5%2Ck%3D4)) | X | Stated in Table S1 in Paper [1] |
-|<img src="https://render.githubusercontent.com/render/math?math=d_S"> | Subclinical Infectiousness Duration | ![\Gamma(\mu=5.0,k=4)](https://render.githubusercontent.com/render/math?math=%5CGamma(%5Cmu%3D5.0%2Ck%3D4)) | X | Stated in Table S1 in Paper [1] |
+|<img src="https://render.githubusercontent.com/render/math?math=d_E"> | Latent period | ![\Gamma(\mu=4.0,k=4)](https://render.githubusercontent.com/render/math?math=%5CGamma(%5Cmu%3D4.0%2Ck%3D4)) | [2][3][4] | Stated in Table S1 in Paper [1] | 
+|<img src="https://render.githubusercontent.com/render/math?math=d_P"> | Pre-Clinical Infectiousness Duration | ![\Gamma(\mu=1.5,k=4)](https://render.githubusercontent.com/render/math?math=%5CGamma(%5Cmu%3D1.5%2Ck%3D4)) | [5] | Stated in Table S1 in Paper [1] |
+|<img src="https://render.githubusercontent.com/render/math?math=d_C"> | Clinical Infectiousness Duration | ![\Gamma(\mu=3.5,k=4)](https://render.githubusercontent.com/render/math?math=%5CGamma(%5Cmu%3D3.5%2Ck%3D4)) | [2][3][4] | Stated in Table S1 in Paper [1] |
+|<img src="https://render.githubusercontent.com/render/math?math=d_S"> | Subclinical Infectiousness Duration | ![\Gamma(\mu=5.0,k=4)](https://render.githubusercontent.com/render/math?math=%5CGamma(%5Cmu%3D5.0%2Ck%3D4)) | [1] | _"Assumed to be the same duration as total infectious period for clinical cases, including preclinical transmission"_ |
+| ![f](https://render.githubusercontent.com/render/math?math=f) | Relative infectiousness of subclinical cases | 50% | [1] | Assumed |
+| ![c_{ij}](https://render.githubusercontent.com/render/math?math=c_%7Bij%7D) | UK Contact Matrix | - | [6] | Number of age-_j_ individuals contacted by age-_i_ individual per day |
+| ![N_{i}](https://render.githubusercontent.com/render/math?math=N_%7Bi%7D) | Number of age-_i_ individuals | - | See above | Demographic data (Office for National Statistics) |
 
 ## References
 1. [_The effect of non-pharmaceutical interventions on COVID-19 cases, deaths and demand for hospital services in the UK: a modelling study_, N. G. Davies et. al, 2020](https://cmmid.github.io/topics/covid19/uk-scenario-modelling.html), Table S1, pg. 23
@@ -23,3 +26,7 @@ Through examination of the contained files within the repository the following d
 3. _Epidemiology and Transmission of COVID-19 in Shenzhen China: Analysis of 391 cases and 1,286 of their close contacts_, medRxiv. 2020;2020.03.03.20028423.
 
 4. _Serial interval of novel coronavirus (2019-nCoV) infections_, medRxiv. 2020; 2020.02.03.20019497
+
+5. _The contribution of pre-symptomatic infection to the transmission dynamics of COVID-2019_, Liu Y et. al, Wellcome Open Research. 2020;5:58.
+
+6. _Social contacts and mixing patterns relevant to the spread of infectious diseases_, J. Mossong et. al, PLoS Med. 2008;5 e74.
