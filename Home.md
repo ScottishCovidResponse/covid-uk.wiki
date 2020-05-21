@@ -17,6 +17,7 @@ Through examination of the contained files within the repository the following d
 | ![f](https://render.githubusercontent.com/render/math?math=f) | Relative infectiousness of subclinical cases | 50% | [1] | Assumed |
 | ![c_{ij}](https://render.githubusercontent.com/render/math?math=c_%7Bij%7D) | UK Contact Matrix | - | [6] | Number of age-_j_ individuals contacted by age-_i_ individual per day |
 | ![N_{i}](https://render.githubusercontent.com/render/math?math=N_%7Bi%7D) | Number of age-_i_ individuals | - | See above | Demographic data (Office for National Statistics) |
+| - | Proportion of hospitalised cases requiring critical care | 30% | [7] | Stated in Table S1 in Paper [1] |
 
 ## References
 1. [_The effect of non-pharmaceutical interventions on COVID-19 cases, deaths and demand for hospital services in the UK: a modelling study_, N. G. Davies et. al, 2020](https://cmmid.github.io/topics/covid19/uk-scenario-modelling.html), Table S1, pg. 23
@@ -30,3 +31,5 @@ Through examination of the contained files within the repository the following d
 5. _The contribution of pre-symptomatic infection to the transmission dynamics of COVID-2019_, Liu Y et. al, Wellcome Open Research. 2020;5:58.
 
 6. _Social contacts and mixing patterns relevant to the spread of infectious diseases_, J. Mossong et. al, PLoS Med. 2008;5 e74.
+
+7. _A Trial of Lopinavir-Ritonavir in Adults Hospitalized with Sever Covid-19_, B. Cao et. al, N Engl H Med. 2020. doi:10.1056/NEJMoa2001282.
