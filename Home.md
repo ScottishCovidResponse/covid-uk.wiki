@@ -7,7 +7,7 @@ Through examination of the contained files within the repository the following d
 |`covidm/data/wpp2019_pop2020.rds`|World population data taken from the World Population Prospects 2019|Female [.xlsx ](https://population.un.org/wpp/Download/Files/1_Indicators%20(Standard)/EXCEL_FILES/1_Population/WPP2019_POP_F07_3_POPULATION_BY_AGE_FEMALE.xlsx)<br/>Male [.xlsx ](https://population.un.org/wpp/Download/Files/1_Indicators%20(Standard)/EXCEL_FILES/1_Population/WPP2019_POP_F07_2_POPULATION_BY_AGE_MALE.xlsx)|
 | `data/Global_Mobility_Report.csv` | Mobility of Populations in Different Countries* | [.csv](https://www.gstatic.com/covid19/mobility/Global_Mobility_Report.csv)|
 
-* Only appears to be used in plotting script
+\* Only appears to be used in plotting script
 
 # Parameters
 
