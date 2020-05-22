@@ -24,7 +24,7 @@ Through examination of the contained files within the repository the following d
 |<img src="https://render.githubusercontent.com/render/math?math=d_H"> | Hospitalization | 1 | - | Hospitalization Ignored |
 | - | Incubation period | ![d_E+d_P; \mu=5.5](https://render.githubusercontent.com/render/math?math=d_E%2Bd_P%3B%20%5Cmu%3D5.5) | [1] | Derived |
 | ![f](https://render.githubusercontent.com/render/math?math=f) | Relative infectiousness of subclinical cases | 50% | [1] | Assumed |
-| ![c_{ij}](https://render.githubusercontent.com/render/math?math=c_%7Bij%7D) | UK Contact Matrix | - | [6] | Number of age-_j_ individuals contacted by age-_i_ individual per day |
+| ![c_{ij}](https://render.githubusercontent.com/render/math?math=c_%7Bij%7D) | UK Contact Matrices | `covidm/data/all_matrices.rds` | [6] | Number of age-_j_ individuals contacted by age-_i_ individual per day |
 | ![N_{i}](https://render.githubusercontent.com/render/math?math=N_%7Bi%7D) | Number of age-_i_ individuals | - | See above | Demographic data (Office for National Statistics) |
 | - | Proportion of hospitalised cases requiring critical care | 30% | [7] | Stated in Table S1 in Paper [1] |
 | ![d_E+(y_i(d_P+d_C)+(1-y_i)d_S)/2](https://render.githubusercontent.com/render/math?math=d_E%2B(y_i(d_P%2Bd_C)%2B(1-y_i)d_S)%2F2) | Serial Interval | 6.5 days | [2][3][4] | Derived <br/> Stated in Table S1 in Paper [1] |
