@@ -28,7 +28,10 @@ Through examination of the contained files within the repository the following d
 | ![N_{i}](https://render.githubusercontent.com/render/math?math=N_%7Bi%7D) | Number of age-_i_ individuals | - | See above | Demographic data (Office for National Statistics) |
 | - | Proportion of hospitalised cases requiring critical care | 30% | [7] | Stated in Table S1 in Paper [1] |
 | ![d_E+(y_i(d_P+d_C)+(1-y_i)d_S)/2](https://render.githubusercontent.com/render/math?math=d_E%2B(y_i(d_P%2Bd_C)%2B(1-y_i)d_S)%2F2) | Serial Interval | 6.5 days | [2][3][4] | Derived <br/> Stated in Table S1 in Paper [1] |
-| - | Delay from onset to death | ![\Gamma(\mu=1.5,k=4)](https://render.githubusercontent.com/render/math?math=%5CGamma(%5Cmu%3D22%2Ck%3D22)) | [7][8] | Stated in Table S1 of Paper [1]|
+| - | Delay from onset to hospitalization | ![\Gamma(\mu=7,k=7)](https://render.githubusercontent.com/render/math?math=%5CGamma(%5Cmu%3D7%2Ck%3D7)) | [7][8] | Stated in Table S1 of Paper [1]|
+| - | Duration of hospitalization | ![\Gamma(\mu=10,k=10)](https://render.githubusercontent.com/render/math?math=%5CGamma(%5Cmu%3D7%2Ck%3D7)) | [7] | Stated in Table S1 of Paper [1]|
+| - |Proportion of hospitalized cases requiring critical care | 30% | [7] | Stated in Table S1 of Paper [1]|
+| - | Delay from onset to death | ![\Gamma(\mu=22,k=22)](https://render.githubusercontent.com/render/math?math=%5CGamma(%5Cmu%3D22%2Ck%3D22)) | [7][8] | Stated in Table S1 of Paper [1]|
 
 ## References
 1. [_The effect of non-pharmaceutical interventions on COVID-19 cases, deaths and demand for hospital services in the UK: a modelling study_, N. G. Davies et. al, 2020](https://cmmid.github.io/topics/covid19/uk-scenario-modelling.html), Table S1, pg. 23
