@@ -29,7 +29,7 @@ Through examination of the contained files within the repository the following d
 | - | Proportion of hospitalised cases requiring critical care | 30% | [7] | Stated in Table S1 in Paper [1] |
 | ![d_E+(y_i(d_P+d_C)+(1-y_i)d_S)/2](https://render.githubusercontent.com/render/math?math=d_E%2B(y_i(d_P%2Bd_C)%2B(1-y_i)d_S)%2F2) | Serial Interval | 6.5 days | [2][3][4] | Derived <br/> Stated in Table S1 in Paper [1] |
 | - | Delay from onset to hospitalization | ![\Gamma(\mu=7,k=7)](https://render.githubusercontent.com/render/math?math=%5CGamma(%5Cmu%3D7%2Ck%3D7)) | [7][8] | Stated in Table S1 of Paper [1]|
-| - | Duration of hospitalization | ![\Gamma(\mu=10,k=10)](https://render.githubusercontent.com/render/math?math=%5CGamma(%5Cmu%3D7%2Ck%3D7)) | [7] | Stated in Table S1 of Paper [1]|
+| - | Duration of hospitalization | ![\Gamma(\mu=10,k=10)](https://render.githubusercontent.com/render/math?math=%5CGamma(%5Cmu%3D10%2Ck%3D10)) | [7] | Stated in Table S1 of Paper [1]|
 | - |Proportion of hospitalized cases requiring critical care | 30% | [7] | Stated in Table S1 of Paper [1]|
 | - | Delay from onset to death | ![\Gamma(\mu=22,k=22)](https://render.githubusercontent.com/render/math?math=%5CGamma(%5Cmu%3D22%2Ck%3D22)) | [7][8] | Stated in Table S1 of Paper [1]|
 
