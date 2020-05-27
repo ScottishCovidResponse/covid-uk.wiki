@@ -1,38 +1,3 @@
-# Outline
-
-## `covidy` Parameter
-
-`covid_scenario` contains age specific clinical fractions as estimated by MCMC. It has the raw MCMC draws, so each row corresponds to a draw from the posterior. To quote from the pre-print: "The age-specific clinical fraction <img src="https://render.githubusercontent.com/render/math?math=y_i"> was adopted from an estimate based on case data from 6 countries [11] , and the relative infectiousness of subclinical cases, <img src="https://render.githubusercontent.com/render/math?math=f"> , was assumed to be 50% relative to clinical cases, as we assumed in a previous study [11] .” This clinical fraction is required for the calculation of the R(0) through the next generation matrix as there are clinical specific parameters.
-
-However, there is an inconsistency in the code as defined. They are both fixing parameters and fixing R(0), this creates an issue, as the parameters fully determine the model R(0) through the greatest eigenvalue of the next generation matrix, so the model functionally has two R(0)s, thus they have to make a correction for this, this is calculated in `u_adj` with the ratio of sampled R(0) from the normal distribution and the “empirical” R(0) as defined by the parameters. Based on the definitions in the paper, I believe this is an adjustment to individual susceptibility to infection. They then use this adjustment to the individual’s susceptibility to infection to correct things downstream.
-
-## Levels
-Three levels of population grouping:
-Level 0:
-```
-[1] "UK | UNITED KINGDOM"
-```
-Level 1:
-```
-[1] "UK | ENGLAND"          "UK | WALES"            "UK | SCOTLAND"         "UK | NORTHERN IRELAND"
-```
-Level 2:
-```
-UK | NORTH EAST
-UK | NORTH WEST
-UK | YORKSHIRE AND THE HUMBER
-UK | EAST MIDLANDS
-UK | WEST MIDLANDS
-UK | EAST
-UK | LONDON
-UK | SOUTH EAST
-UK | SOUTH WEST
-UK | WALES
-UK | SCOTLAND
-UK | NORTHERN IRELAND
-```
-Level 3 & Level 4 have higher granularity still.
-
 # Data Sources
 Through examination of the contained files within the repository the following data sources have been identified:
 
@@ -74,6 +39,71 @@ Through examination of the contained files within the repository the following d
 
 ## Binning
 Bin age in bins of 5 years up to 84 (e.g. `0-4`,`5-9` etc) then rest fall in bin of 85+.
+
+# Appendices
+
+## UK Parameters
+Existing data is loaded and assembled when building the variable `UKParameters1` which contains:
+```
+type           : chr "SEI3R"
+  dE             : num [1:241] 9.21e-06 6.02e-04 3.27e-03 8.38e-03 1.54e-02 ...
+  dIp            : num [1:241] 0.000395 0.018594 0.069279 0.119197 0.145304 ...
+  dIa            : num [1:241] 3.85e-06 2.62e-04 1.49e-03 4.00e-03 7.71e-03 ...
+  dIs            : num [1:241] 1.55e-05 9.85e-04 5.17e-03 1.28e-02 2.27e-02 ...
+  dH             : num 1
+  dC             : num 1
+  size           : num [1:16] 3914028 4138524 3858894 3669250 4184575 ...
+  matrices       :List of 4
+  contact        : num [1:4] 1 1 1 1
+  contact_mult   : num(0)
+  contact_lowerto: num(0)
+  u              : num [1:16] 0.08 0.08 0.08 0.08 0.08 0.08 0.08 0.08 0.08 0.08 ...
+  y              : num [1:16] 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 ...
+  fIp            : num [1:16] 1 1 1 1 1 1 1 1 1 1 ...
+  fIs            : num [1:16] 1 1 1 1 1 1 1 1 1 1 ...
+  fIa            : num [1:16] 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 ...
+  rho            : num [1:16] 1 1 1 1 1 1 1 1 1 1 ...
+  tau            : num [1:16] 1 1 1 1 1 1 1 1 1 1 ...
+  seed_times     : num 1
+  dist_seed_ages : num [1:16] 1 1 1 1 1 1 1 1 1 1 ...
+  schedule       : list()
+  observer       : NULL
+  name           : chr "UK | UNITED KINGDOM"
+  group_names    : chr [1:16] "0-4" "5-9" "10-14" "15-19" ...
+```
+
+## `covidy` Parameter
+
+`covid_scenario` contains age specific clinical fractions as estimated by MCMC. It has the raw MCMC draws, so each row corresponds to a draw from the posterior. To quote from the pre-print: "The age-specific clinical fraction <img src="https://render.githubusercontent.com/render/math?math=y_i"> was adopted from an estimate based on case data from 6 countries [11] , and the relative infectiousness of subclinical cases, <img src="https://render.githubusercontent.com/render/math?math=f"> , was assumed to be 50% relative to clinical cases, as we assumed in a previous study [11] .” This clinical fraction is required for the calculation of the R(0) through the next generation matrix as there are clinical specific parameters.
+
+However, there is an inconsistency in the code as defined. They are both fixing parameters and fixing R(0), this creates an issue, as the parameters fully determine the model R(0) through the greatest eigenvalue of the next generation matrix, so the model functionally has two R(0)s, thus they have to make a correction for this, this is calculated in `u_adj` with the ratio of sampled R(0) from the normal distribution and the “empirical” R(0) as defined by the parameters. Based on the definitions in the paper, I believe this is an adjustment to individual susceptibility to infection. They then use this adjustment to the individual’s susceptibility to infection to correct things downstream.
+
+## Levels
+Three levels of population grouping:
+Level 0:
+```
+[1] "UK | UNITED KINGDOM"
+```
+Level 1:
+```
+[1] "UK | ENGLAND"          "UK | WALES"            "UK | SCOTLAND"         "UK | NORTHERN IRELAND"
+```
+Level 2:
+```
+UK | NORTH EAST
+UK | NORTH WEST
+UK | YORKSHIRE AND THE HUMBER
+UK | EAST MIDLANDS
+UK | WEST MIDLANDS
+UK | EAST
+UK | LONDON
+UK | SOUTH EAST
+UK | SOUTH WEST
+UK | WALES
+UK | SCOTLAND
+UK | NORTHERN IRELAND
+```
+Level 3 & Level 4 have higher granularity still.
 
 ## References
 1. [_The effect of non-pharmaceutical interventions on COVID-19 cases, deaths and demand for hospital services in the UK: a modelling study_, N. G. Davies et. al, 2020](https://cmmid.github.io/topics/covid19/uk-scenario-modelling.html), Table S1, pg. 23
