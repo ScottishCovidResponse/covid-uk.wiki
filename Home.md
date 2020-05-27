@@ -1,3 +1,15 @@
+# Development
+
+Development is currently being made on the `kzscisoft-dev` branch. The following has been altered in the code forked from LSHTM:
+
+* Parameters have been identified and extracted into external files which are read into the model, these can be found in `configuration/parameters.ini`. Most parameters are applied as factors to a vector which is the same length as the number of age bins.
+
+* Dockerfile for easy running across all systems.
+
+* Settings file where other options which do not fall under the "parameters" category are set.
+
+* Command line arguments for pointing model to locations such as the main root directory, the parameters file, the contact matrices file etc.
+
 # Data Sources
 Through examination of the contained files within the repository the following data sources have been identified:
 
@@ -10,6 +22,8 @@ Through examination of the contained files within the repository the following d
 \* Only appears to be used in plotting script
 
 # Parameters
+
+Actual confirmed and "usable" parameters can be identified within the `configuration/parameters.ini` file on the `kzscisoft-dev` branch of this repository. 
 
 ## Issues
 
