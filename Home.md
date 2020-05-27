@@ -1,3 +1,38 @@
+# Outline
+
+## `covidy` Parameter
+
+`covid_scenario` contains age specific clinical fractions as estimated by MCMC. It has the raw MCMC draws, so each row corresponds to a draw from the posterior. To quote from the pre-print: "The age-specific clinical fraction <img src="https://render.githubusercontent.com/render/math?math=y_i"> was adopted from an estimate based on case data from 6 countries [11] , and the relative infectiousness of subclinical cases, <img src="https://render.githubusercontent.com/render/math?math=f"> , was assumed to be 50% relative to clinical cases, as we assumed in a previous study [11] .” This clinical fraction is required for the calculation of the R(0) through the next generation matrix as there are clinical specific parameters.
+
+However, there is an inconsistency in the code as defined. They are both fixing parameters and fixing R(0), this creates an issue, as the parameters fully determine the model R(0) through the greatest eigenvalue of the next generation matrix, so the model functionally has two R(0)s, thus they have to make a correction for this, this is calculated in `u_adj` with the ratio of sampled R(0) from the normal distribution and the “empirical” R(0) as defined by the parameters. Based on the definitions in the paper, I believe this is an adjustment to individual susceptibility to infection. They then use this adjustment to the individual’s susceptibility to infection to correct things downstream.
+
+## Levels
+Three levels of population grouping:
+Level 0:
+```
+[1] "UK | UNITED KINGDOM"
+```
+Level 1:
+```
+[1] "UK | ENGLAND"          "UK | WALES"            "UK | SCOTLAND"         "UK | NORTHERN IRELAND"
+```
+Level 2:
+```
+UK | NORTH EAST
+UK | NORTH WEST
+UK | YORKSHIRE AND THE HUMBER
+UK | EAST MIDLANDS
+UK | WEST MIDLANDS
+UK | EAST
+UK | LONDON
+UK | SOUTH EAST
+UK | SOUTH WEST
+UK | WALES
+UK | SCOTLAND
+UK | NORTHERN IRELAND
+```
+Level 3 & Level 4 have higher granularity still.
+
 # Data Sources
 Through examination of the contained files within the repository the following data sources have been identified:
 
