@@ -38,9 +38,7 @@ Through examination of the contained files within the repository the following d
 | - | Delay from onset to death | ![\Gamma(\mu=22,k=22)](https://render.githubusercontent.com/render/math?math=%5CGamma(%5Cmu%3D22%2Ck%3D22)) | [7][8] | Stated in Table S1 of Paper [1]|
 
 ## Binning
-
-Ages are binned as follows:
-`0-4 5-9 10-14 15-19 20-24 25-29 30-34 35-39 40-44 45-49 50-54 55-59 60-64 65-69 70-74 75-79 80-84 85+`
+Bin age in bins of 5 years up to 84 (e.g. `0-4`,`5-9` etc) then rest fall in bin of 85+.
 
 ## References
 1. [_The effect of non-pharmaceutical interventions on COVID-19 cases, deaths and demand for hospital services in the UK: a modelling study_, N. G. Davies et. al, 2020](https://cmmid.github.io/topics/covid19/uk-scenario-modelling.html), Table S1, pg. 23
