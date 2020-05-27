@@ -15,6 +15,8 @@ Through examination of the contained files within the repository the following d
 
 * The amount of time a given individual spends in states <img src="https://render.githubusercontent.com/render/math?math=E">, <img src="https://render.githubusercontent.com/render/math?math=I_P"> , <img src="https://render.githubusercontent.com/render/math?math=I_C"> , or <img src="https://render.githubusercontent.com/render/math?math=I_S"> is drawn from distributions <img src="https://render.githubusercontent.com/render/math?math=d_E">, <img src="https://render.githubusercontent.com/render/math?math=d_P">,<img src="https://render.githubusercontent.com/render/math?math=d_C"> or <img src="https://render.githubusercontent.com/render/math?math=d_S">, respectively. However the code refers to variables `dE`, `dIp`, `dIa` and `dIs`. `dIa` is unknown and not described in the paper, also the definition of these variables appears to not match the paper. 
 
+* High probability that paper does not describe the current state of the model.
+
 ## Parameter Table
 
 |**Parameter**|**Description**|**Value**|**Source**|**Comments**|
