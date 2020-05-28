@@ -31,6 +31,10 @@ Actual confirmed and "usable" parameters can be identified within the `configura
 
 * High probability that paper does not describe the current state of the model.
 
+Addendum - 28/5/20
+
+* dIa corresponds to dIs from the pre-print. dIs corresponds to dIc from the pre-print. The model is coded as in the pre-print if those two substitutions are made.
+
 ## Parameter Table
 
 |**Parameter**|**Description**|**Value**|**Source**|**Comments**|
