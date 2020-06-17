@@ -10,6 +10,9 @@ Development is currently being made on the `kzscisoft-dev` branch. The following
 
 * Command line arguments for pointing model to locations such as the main root directory, the parameters file, the contact matrices file etc.
 
+# Latest Publication
+The latest publication can be found [here](https://www.thelancet.com/action/showPdf?pii=S2468-2667%2820%2930133-X).
+
 # Data Sources
 Through examination of the contained files within the repository the following data sources have been identified:
 
