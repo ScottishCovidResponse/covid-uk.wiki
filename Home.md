@@ -40,13 +40,13 @@ Addendum - 28/5/20
 
 * dIa corresponds to dIs from the pre-print. dIs corresponds to dIc from the pre-print. The model is coded as in the pre-print if those two substitutions are made.
 
-## Parameter Table
+## Parameter Table (Likely Out of Data - See [Here](#api-parametersdistributions))
 
 |**Parameter**|**Description**|**Value**|**Source**|**Comments**|
 |:---:|---|---|---|---|
 |<img src="https://render.githubusercontent.com/render/math?math=d_E"> | Latent period | ![\Gamma(\mu=4.0,k=4)](https://render.githubusercontent.com/render/math?math=%5CGamma(%5Cmu%3D4.0%2Ck%3D4)) | [2][3][4] | Stated in Table S1 in Paper [1] | 
-|<img src="https://render.githubusercontent.com/render/math?math=d_P"> | Pre-Clinical Infectiousness Duration | ![\Gamma(\mu=1.5,k=4)](https://render.githubusercontent.com/render/math?math=%5CGamma(%5Cmu%3D1.5%2Ck%3D4)) | [5] | Stated in Table S1 in Paper [1] |
-|<img src="https://render.githubusercontent.com/render/math?math=d_C"> | Clinical Infectiousness Duration | ![\Gamma(\mu=3.5,k=4)](https://render.githubusercontent.com/render/math?math=%5CGamma(%5Cmu%3D3.5%2Ck%3D4)) | [2][3][4] | Stated in Table S1 in Paper [1] |
+|<img src="https://render.githubusercontent.com/render/math?math=d_P"> | Pre-Clinical Infectiousness Duration | ![\Gamma(\mu=1.5,k=4)](https://render.githubusercontent.com/render/math?math=%5CGamma(%5Cmu%3D1.5%2Ck%3D4)) | [5] | Stated in Table S1 in Paper [1] | 
+|<img src="https://render.githubusercontent.com/render/math?math=d_C"> | Clinical Infectiousness Duration | ![\Gamma(\mu=3.5,k=4)](https://render.githubusercontent.com/render/math?math=%5CGamma(%5Cmu%3D3.5%2Ck%3D4)) | [2][3][4] | Stated in Table S1 in Paper [1] | 
 |<img src="https://render.githubusercontent.com/render/math?math=d_S"> | Subclinical Infectiousness Duration | ![\Gamma(\mu=5.0,k=4)](https://render.githubusercontent.com/render/math?math=%5CGamma(%5Cmu%3D5.0%2Ck%3D4)) | [1] | _"Assumed to be the same duration as total infectious period for clinical cases, including preclinical transmission"_ | 
 |<img src="https://render.githubusercontent.com/render/math?math=d_H"> | Hospitalization | 1 | - | Hospitalization Ignored |
 | - | Incubation period | ![d_E+d_P; \mu=5.5](https://render.githubusercontent.com/render/math?math=d_E%2Bd_P%3B%20%5Cmu%3D5.5) | [1] | Derived |
@@ -62,6 +62,18 @@ Addendum - 28/5/20
 
 ## Binning
 Bin age in bins of 5 years up to 84 (e.g. `0-4`,`5-9` etc) then rest fall in bin of 85+.
+
+## API Parameters/Distributions
+The following are parameters/distributions that are possible candidates for the API schema, subject to review:
+
+|**Code Label**|**Description**|**Default**|**Suggested Type**|
+|---|---|---|---|
+| `t_max` | Maximum time step | `80` | `point-estimate` |
+| `t_step` | Time Interval | `0.25` | `point-estimate` |
+| `dE` | Latent period | `gamma[mu=4.0, k=4.0]` | `distribution` |
+| `dIs` | Subclinical Infection | `gamma[mu=3.5, k=4.0]` | `distribution` |
+| `dIa` | Asymptomatic Infection | `gamma[mu=5.0, k=4.0]` | `distribution` |
+| `dIp` | Preclinical Infection | `gamma[mu=1.5, k=4.0]` | `distribution` |
 
 # Appendices
 
