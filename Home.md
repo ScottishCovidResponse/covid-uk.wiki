@@ -22,7 +22,7 @@ Through examination of the contained files within the repository the following d
 |`covidm/data/wpp2019_pop2020.rds`|World population data taken from the World Population Prospects 2019|Female [.xlsx ](https://population.un.org/wpp/Download/Files/1_Indicators%20(Standard)/EXCEL_FILES/1_Population/WPP2019_POP_F07_3_POPULATION_BY_AGE_FEMALE.xlsx)<br/>Male [.xlsx ](https://population.un.org/wpp/Download/Files/1_Indicators%20(Standard)/EXCEL_FILES/1_Population/WPP2019_POP_F07_2_POPULATION_BY_AGE_MALE.xlsx)|
 | `data/Global_Mobility_Report.csv` | Mobility of Populations in Different Countries* | [.csv](https://www.gstatic.com/covid19/mobility/Global_Mobility_Report.csv)|
 | `uk_survey` | Social Contact Data | [dataset](https://doi.org/10.5281/zenodo.1043437)|
-|`MUestimates_all_locations_[1,2].xlsx`| Contact Matrices for 152 countries | [datasets](https://doi.org/10.1371/journal.pcbi.1005697.s002)|
+|`MUestimates_all_locations_[1,2].xlsx`| Contact Matrices for 152 countries<br>_Projecting social contact matrices in 152 countries using contact surveys and demographic data, A. R. Cook et. al._ | [datasets](https://doi.org/10.1371/journal.pcbi.1005697.s002)|
 
 \* Only appears to be used in plotting script
 
