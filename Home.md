@@ -13,6 +13,72 @@ Development is currently being made on the `kzscisoft-dev` branch. The following
 # Latest Publication
 The latest publication can be found [here](https://www.thelancet.com/action/showPdf?pii=S2468-2667%2820%2930133-X).
 
+# SCRC Implementation
+
+This section contains details relating to the final standard of the model with which cross-validation will be performed.
+
+## Outline
+
+* The model is now set to run for a single sample using data for that sample and for the overall region being observed, in the case of SCRC this will likely be a particular health board, and the data for the whole of Scotland. The model runs now within 10 seconds due to there now being only one loop iteration for variables such as `lockdown`, and there only being one sample to deal with (not 186).
+
+* Outputs from the model are `output/*-dynamics.qs` and `output/*-totals.qs`, from a first look it seems we will be mainly interested in `totals` as this contains the populations within each compartment with/without lockdown implemented.
+
+* A `SCRC/R/BuildStructures.R` script is responsible for the bulk of the work in assembling the parameters into the form needed by the model. This script has been structured such as to be usable for both local and API cases. The assembly of the local data included with the model into a form readable by `BuildStructures.R` is handled by `SCRC/R/localdata.R` and an analog will be written for the API, both creating an arguments object which is later interpreted and added to.
+
+## Running
+
+The model will have three modes of running:
+1. Local mode: Read the data within the existing folders. This will mostly be for demonstration purposes:
+```
+Rscript run_model.R <n-realisations> --local
+```
+2. Remote mode: Read the data and parameters from the pipeline.
+```
+Rscript run_model.R <n-realisations>
+```
+3. Test mode: Run the model and just dump the parameters to files to be tested by the included test scripts.
+```
+Rscript run_model.R 1 --local --dump
+```
+
+## Parameter Structure
+
+The following parameters are configurable by the API:
+
+|**Parameter**|**Description**|
+|---|---|
+| | |
+
+## Data File Structure
+
+The following is a description of the structure for each dataset required by the model:
+
+### Contact Matrices
+
+* Two sets of four matrices: "Home", "Work", "School", "Other". One for the region (Scotland) and another for the specific sample (e.g. Health board/subregion).
+
+* Each matrix has columns/rows in bins of 5 age years starting `0-4` and ending `75+`.
+
+* These matrices should ultimately be in a list form:
+```
+matrices = list(`Scotland` = list(other=..., home = ..., ...), `HealthBoardX` = list(other=..., home = ..., ...)
+```
+the model accesses these matrices using the place as a key labelled as `region_name = "Scotland"` and 
+`sample_name="HealthBoardX"` within constructed the arguments list.
+
+### Population Structure
+
+Single value `size` given for region/sample populations which is combined number of male and female members. As such only two numbers are
+actually needed.
+
+### Age Varying Symptomatic Rates
+
+Model includes a premade dataframe which contains age varying symptomatic rates with columns:
+```
+"trial" "lp"    "chain" "ll"    "f_00"  "f_10"  "f_20"  "f_30"  "f_40"  "f_50"  "f_60"  "f_70"  "size"
+```
+the meaning and definitions behind this are currently unclear to me.
+
 # Data Sources
 Through examination of the contained files within the repository the following data sources have been identified:
 
