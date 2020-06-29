@@ -79,6 +79,14 @@ Model includes a premade dataframe which contains age varying symptomatic rates 
 ```
 the meaning and definitions behind this are currently unclear to me.
 
+### Health Burden Processes Data
+
+Data relating to the proportion of people within each category.
+This exists as a dataframe with the following columns:
+```
+"Age" "Prop_symptomatic" "IFR" "Prop_inf_hosp" "Prop_inf_critical" "Prop_critical_fatal" "Prop_noncritical_fatal" "Prop_symp_hospitalised" "Prop_hospitalised_critical"
+```
+and the data are arranged in columns of multiples of 10 years `10-100` inclusive.
 # Data Sources
 Through examination of the contained files within the repository the following data sources have been identified:
 
