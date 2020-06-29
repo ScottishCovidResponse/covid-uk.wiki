@@ -41,6 +41,10 @@ Rscript run_model.R <n-realisations>
 Rscript run_model.R 1 --local --dump
 ```
 
+## Pipeline Model Automation
+
+An important difference between API running and local running is the existence of a script that handles the fetching of the relevant data and then actually calling the model above once for each of the received contact matrices fetched. Note this is different to the vanilla model which does allow import of several matrices but does not offer distinction between the various regions, that is why these need to be run separately.
+
 ## Parameter Structure
 
 The following parameters are configurable by the API:
