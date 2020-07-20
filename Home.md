@@ -41,6 +41,17 @@ Rscript run_model.R <n-realisations>
 Rscript run_model.R 1 --local --dump
 ```
 
+## Plotting
+
+The plotting side of the model run is still at early stages but seems to work ok. However some warnings do appear when the `plot_results.R` script is run, some of these can be ignored as they are simply due to the particular parameter choice (i.e. having lockdown based on ICU occupancy as `NA`), others may require addressing.
+
+Due to the model now being designed to run on a single region at a time the plots display results for just that region. If the output files from a run are labelled `run-<label>-<n-realisations` then the plotting script is run from the repo root as:
+
+```
+Rscript plot_results.R run-<label>-<n-realisations>`
+```
+with a PDF and CSV file being produced within the `outputs` folder.
+
 ## Pipeline Model Automation
 
 An important difference between API running and local running is the existence of a script that handles the fetching of the relevant data and then actually calling the model above once for each of the received contact matrices fetched. Note this is different to the vanilla model which does allow import of several matrices but does not offer distinction between the various regions, that is why these need to be run separately.
