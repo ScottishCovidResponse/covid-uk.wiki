@@ -58,11 +58,33 @@ An important difference between API running and local running is the existence o
 
 ## Parameter Structure
 
-The following parameters are configurable by the API:
+Parameters for the API interpretation of the model are read from TOML files which also group them into groups.
 
-|**Parameter**|**Description**|
-|---|---|
-| | |
+### R0
+
+`R0` is the distribution from which R0 values are drawn, it is a normal distribution with parameters for scale and location.
+
+[TOML](https://github.com/ScottishCovidResponse/covid-uk/blob/dev/SCRC/pipeline_data/R0/data.toml)
+
+### Seeding
+Seeding includes parameters used to seed the model, these include:
+
+- `seed` the seed itself.
+- `min_age` the minimum age for infection seeding.
+- `max_age` the maximum age for infection seeding.
+- `seeding_min_start_day` the minimum day from which infection seeding starts.
+- `seeding_max_start_day` the latest point at which seeding of infection could start.
+
+[TOML](https://github.com/ScottishCovidResponse/covid-uk/blob/dev/SCRC/pipeline_data/seeding/data.toml)
+
+### Time
+Simulation duration parameters:
+
+- `start_day` starting day for observation (usually `0`)
+- `end_day` end day for observation (usually `365`)
+- `start_date_posix` starting date in posix form.
+
+[TOML](https://github.com/ScottishCovidResponse/covid-uk/blob/dev/SCRC/pipeline_data/time/data.toml)
 
 ## Data File Structure
 
