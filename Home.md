@@ -44,9 +44,11 @@ When running with the pipeline additional output files are produced within the `
 
 ## Plotting
 
-The plotting side of the model run is still at early stages but seems to work ok. However some warnings do appear when the `plot_results.R` script is run, some of these can be ignored as they are simply due to the particular parameter choice (i.e. having lockdown based on ICU occupancy as `NA`), others may require addressing.
+**Plotting is performed by default when running via the API**
 
-Due to the model now being designed to run on a single region at a time the plots display results for just that region. If the output files from a run are labelled `run-<label>-<n-realisations` then the plotting script is run from the repo root as:
+Warnings may appear during the plotting stage, these simply indicate that some data are not available due to the particular choice of parameters.
+
+Due to the model now being designed to run on a single region at a time the plots display results for just that region. If the output files from a run are labelled `run-<label>-<n-realisations>` then the plotting script is run from the repo root as:
 
 ```
 Rscript plot_results.R run-<label>-<n-realisations>`
