@@ -59,6 +59,17 @@ with a PDF and CSV file being produced within the `outputs` folder.
 
 An important difference between API running and local running is the existence of a script that handles the fetching of the relevant data and then actually calling the model above once for each of the received contact matrices fetched. Note this is different to the vanilla model which does allow import of several matrices but does not offer distinction between the various regions, that is why these need to be run separately.
 
+## Docker
+
+The model has been proven to run via a Docker container built using the provided `Dockerfile`.
+To build the container, run within the repository root:
+```
+docker build -t covid-uk .
+```
+then run the container:
+```
+docker run --label coviduk -ti covid-uk
+```
 ## Parameter Structure
 
 Parameters for the API interpretation of the model are read from TOML files which also group them into groups.
