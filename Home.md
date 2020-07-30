@@ -40,6 +40,7 @@ Rscript run_model.R <n-realisations>
 ```
 Rscript run_model.R 1 --local --dump
 ```
+When running with the pipeline additional output files are produced within the `output` folder, these are two HDF5 files containing numerical results. Within the final `push_data` statement in `run_model.R` an additional argument of a boolean is available if the user wishes to output as CSV also (set to `FALSE` by default).
 
 ## Plotting
 
