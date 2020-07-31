@@ -70,6 +70,11 @@ then run the container:
 ```
 docker run --label coviduk -ti covid-uk
 ```
+
+## Processing Scripts
+
+Drafts for processing scripts can be found in `SCRC/data_uploading/processing_scripts`. These are an attempt to try to fetch and format data directly from sources as opposed to using the hard coded sources that came with the model itself.
+
 ## Parameter Structure
 
 Parameters for the API interpretation of the model are read from TOML files which also group them into groups.
