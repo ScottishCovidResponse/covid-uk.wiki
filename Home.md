@@ -1,3 +1,30 @@
+# Contents
+
+- [Development](#Development)
+- [Latest Paper Publication](#Latest-Paper-Publication)
+- [SCRC Implementation](#SCRC-Implementation)
+  * [Outline](#Outline)
+  * [Running](#Running)
+  * [Plotting](#Plotting)
+  * [Pipeline Model Automation](#Pipeline-Model-Automation)
+  * [Docker](#Docker)
+  * [Processing Scripts](#Processing-Scripts)
+  * [Parameter Structure](#Parameter-Structure)
+    + [R0](#R0)
+    + [Seeding](#Seeding)
+    + [Time](#Time)
+  * [Data File Structure](#Data-File-Structure)
+    + [Contact Matrices](#Contact-Matrices)
+    + [Population Structure](#Population-Structure)
+    + [Age Varying Symptomatic Rates](#Age-Varying-Symptomatic-Rates)
+    + [Health Burden Processes Data](#Health-Burden-Processes-Data)
+- [Data Sources](#Data-Sources)
+- [Parameters](#Parameters)
+  * [Issues](#Issues)
+  * [Parameter Table](#Parameter-Table)
+  * [Binning](#Binning)
+- [Appendices](#Appendices)
+---
 # Development
 
 Development is currently being made on the `kzscisoft-dev` branch. The following has been altered in the code forked from LSHTM:
@@ -10,8 +37,8 @@ Development is currently being made on the `kzscisoft-dev` branch. The following
 
 * Command line arguments for pointing model to locations such as the main root directory, the parameters file, the contact matrices file etc.
 
-# Latest Publication
-The latest publication can be found [here](https://www.thelancet.com/action/showPdf?pii=S2468-2667%2820%2930133-X).
+# Latest Paper Publication
+The latest publication of the paper by LSHTM can be found [here](https://www.thelancet.com/action/showPdf?pii=S2468-2667%2820%2930133-X).
 
 # SCRC Implementation
 
@@ -170,7 +197,8 @@ Addendum - 28/5/20
 
 * dIa corresponds to dIs from the pre-print. dIs corresponds to dIc from the pre-print. The model is coded as in the pre-print if those two substitutions are made.
 
-## Parameter Table (Likely Out of Date - See [Here](#api-parametersdistributions))
+## Parameter Table
+**Likely Out of Date - See [Here](#api-parametersdistributions)**
 
 |**Parameter**|**Description**|**Value**|**Source**|**Comments**|
 |:---:|---|---|---|---|
@@ -192,18 +220,6 @@ Addendum - 28/5/20
 
 ## Binning
 Bin age in bins of 5 years up to 84 (e.g. `0-4`,`5-9` etc) then rest fall in bin of 85+.
-
-## API Parameters/Distributions
-The following are parameters/distributions that are possible candidates for the API schema, subject to review:
-
-|**Code Label**|**Description**|**Default**|**Suggested Type**|
-|---|---|---|---|
-| `t_max` | Maximum time step | `80` | `point-estimate` |
-| `t_step` | Time Interval | `0.25` | `point-estimate` |
-| `dE` | Latent period | `gamma[mu=4.0, k=4.0]` | `distribution` |
-| `dIs` | Subclinical Infection | `gamma[mu=3.5, k=4.0]` | `distribution` |
-| `dIa` | Asymptomatic Infection | `gamma[mu=5.0, k=4.0]` | `distribution` |
-| `dIp` | Preclinical Infection | `gamma[mu=1.5, k=4.0]` | `distribution` |
 
 # Appendices
 
