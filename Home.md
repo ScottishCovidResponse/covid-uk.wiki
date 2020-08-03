@@ -46,17 +46,17 @@ This section contains details relating to the final standard of the model with w
 
 ## Outline
 
-* The model is now set to run for a single sample using data for that sample and for the overall region being observed, in the case of SCRC this will likely be a particular health board, and the data for the whole of Scotland. The model runs now within 10 seconds due to there now being only one loop iteration for variables such as `lockdown`, and there only being one sample to deal with (not 186).
+- The model is now set to run for a single sample using data for that sample and for the overall region being observed, in the case of SCRC this will likely be a particular health board, and the data for the whole of Scotland. The model runs now within 10 seconds due to there now being only one loop iteration for variables such as `lockdown`, and there only being one sample to deal with (not 186).
 
-* Outputs from the model are `output/*-dynamics.qs` and `output/*-totals.qs`, from a first look it seems we will be mainly interested in `totals` as this contains the populations within each compartment with/without lockdown implemented.
+- Outputs from the model are `output/*-dynamics.qs` and `output/*-totals.qs`, from a first look it seems we will be mainly interested in `totals` as this contains the populations within each compartment with/without lockdown implemented.
 
-* A `SCRC/R/BuildStructures.R` script is responsible for the bulk of the work in assembling the parameters into the form needed by the model. This script has been structured such as to be usable for both local and API cases. The assembly of the local data included with the model into a form readable by `BuildStructures.R` is handled by `SCRC/R/localdata.R` and an analog will be written for the API, both creating an arguments object which is later interpreted and added to.
+- A `SCRC/R/BuildStructures.R` script is responsible for the bulk of the work in assembling the parameters into the form needed by the model. This script has been structured such as to be usable for both local and API cases. The assembly of the local data included with the model into a form readable by `BuildStructures.R` is handled by `SCRC/R/localdata.R` and an analog will be written for the API, both creating an arguments object which is later interpreted and added to.
 
-* As it is not fully known to what level the model will be run, choice of the names given to the two datasets has been difficult. At the moment:
- + `region` refers to the UK as a whole, this parameter set is used only in the calculation of the R0 correction and so (it is assumed) is not the modelled dataset. The choice of name is because this could be either the UK as a whole (as the model is by default) or Scotland.
- + `sample` refers to the data/parameter set which is carried further and (I believe) is the set passed into the C++ model itself. The reason for this vague name choice is this could be a UK subregion (e.g. Glasgow, West Midlands etc), or a health board. 
+- As it is not fully known to what level the model will be run, choice of the names given to the two datasets has been difficult. At the moment:
+  * `region` refers to the UK as a whole, this parameter set is used only in the calculation of the R0 correction and so (it is assumed) is not the modelled dataset. The choice of name is because this could be either the UK as a whole (as the model is by default) or Scotland.
+  * `sample` refers to the data/parameter set which is carried further and (I believe) is the set passed into the C++ model itself. The reason for this vague name choice is this could be a UK subregion (e.g. Glasgow, West Midlands etc), or a health board. 
 
-Note in the case of the HDF5 files read as inputs the names for the above are `uk_national` (the dataset is only used for R0 correction so will likely be held as a constant for the whole UK due to larger statistics) and `subregion` respectively.
+  Note in the case of the HDF5 files read as inputs the names for the above are `uk_national` (the dataset is only used for R0 correction so will likely be held as a constant for the whole UK due to larger statistics) and `subregion` respectively.
 
 ## Running
 
