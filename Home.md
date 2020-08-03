@@ -55,7 +55,8 @@ This section contains details relating to the final standard of the model with w
 * As it is not fully known to what level the model will be run, choice of the names given to the two datasets has been difficult. At the moment:
  + `region` refers to the UK as a whole, this parameter set is used only in the calculation of the R0 correction and so (it is assumed) is not the modelled dataset. The choice of name is because this could be either the UK as a whole (as the model is by default) or Scotland.
  + `sample` refers to the data/parameter set which is carried further and (I believe) is the set passed into the C++ model itself. The reason for this vague name choice is this could be a UK subregion (e.g. Glasgow, West Midlands etc), or a health board. 
- Note that these names are `uk_national` (as it is assumed that due to this being only for an R0 correction that this dataset could possible be held as a constant) and `subregion` in the case of the contact matrix HDF5 file contents.
+
+Note that these names are `uk_national` (the dataset is only used for R0 correction so will likely be held as a constant for the whole UK due to larger statistics) and `subregion` in the case of the contact matrix HDF5 file contents.
 
 ## Running
 
