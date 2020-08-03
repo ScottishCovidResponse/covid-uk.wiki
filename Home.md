@@ -138,7 +138,7 @@ The following is a description of the structure for each dataset required by the
 
 ### Contact Matrices
 
-* Two sets of four matrices: "Home", "Work", "School", "Other". One for the region (Scotland) and another for the specific sample (e.g. Health board/subregion).
+* Two sets of four matrices: "Home", "Work", "School", "Other". One for the region (Scotland) and another for the specific sample (e.g. Health board/subregion). "Other" refers to (within the used [POLYMOD data](https://www.zenodo.org/record/1043438)) "transport", "leisure" and "otherplace".
 
 * Each matrix has columns/rows in bins of 5 age years starting `0-4` and ending `75+`.
 
