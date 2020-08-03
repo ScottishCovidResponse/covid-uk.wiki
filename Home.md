@@ -39,6 +39,7 @@ Development is currently being made on the `kzscisoft-dev` branch. The following
 
 # Latest Paper Publication
 The latest publication of the paper by LSHTM can be found [here](https://www.thelancet.com/action/showPdf?pii=S2468-2667%2820%2930133-X).
+Supplementary material can be found [here](https://www.thelancet.com/cms/10.1016/S2468-2667(20)30133-X/attachment/cee85e76-cffb-42e5-97b6-06a7e1e2379a/mmc1.pdf).
 
 # SCRC Implementation
 
