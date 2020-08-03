@@ -52,6 +52,11 @@ This section contains details relating to the final standard of the model with w
 
 * A `SCRC/R/BuildStructures.R` script is responsible for the bulk of the work in assembling the parameters into the form needed by the model. This script has been structured such as to be usable for both local and API cases. The assembly of the local data included with the model into a form readable by `BuildStructures.R` is handled by `SCRC/R/localdata.R` and an analog will be written for the API, both creating an arguments object which is later interpreted and added to.
 
+* As it is not fully known to what level the model will be run, choice of the names given to the two datasets has been difficult. At the moment:
+ + `region` refers to the UK as a whole, this parameter set is used only in the calculation of the R0 correction and so (it is assumed) is not the modelled dataset. The choice of name is because this could be either the UK as a whole (as the model is by default) or Scotland.
+ + `sample` refers to the data/parameter set which is carried further and (I believe) is the set passed into the C++ model itself. The reason for this vague name choice is this could be a UK subregion (e.g. Glasgow, West Midlands etc), or a health board. 
+ Note that these names are `uk_national` (as it is assumed that due to this being only for an R0 correction that this dataset could possible be held as a constant) and `subregion` in the case of the contact matrix HDF5 file contents.
+
 ## Running
 
 The model will have three modes of running:
