@@ -60,6 +60,7 @@ This section contains details relating to the final standard of the model with w
   Note in the case of the HDF5 contact matrix files read as inputs, the names for the above are `national` and `subregion` respectively.
 
 ## Running
+Before running make sure you have installed all the requirements including those for R found in `SCRC/R/requirements.R`.
 
 The model will have three modes of running:
 1. Local mode: Read the data within the existing folders. This will mostly be for demonstration purposes:
