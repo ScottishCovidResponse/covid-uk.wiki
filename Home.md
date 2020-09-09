@@ -27,7 +27,7 @@
 ---
 # Development
 
-Development is currently being made on the `kzscisoft-dev` branch. The following has been altered in the code forked from LSHTM:
+The following has been altered in the code forked from LSHTM:
 
 * Parameters have been identified and extracted into external files which are read into the model, these can be found in `configuration/parameters.ini`. Most parameters are applied as factors to a vector which is the same length as the number of age bins.
 
