@@ -62,16 +62,16 @@ This section contains details relating to the final standard of the model with w
 ## Running
 Before running make sure you have installed all the requirements including those for R found in `SCRC/R/requirements.R`.
 
-The model will have three modes of running:
-1. Local mode: Read the data within the existing folders. This will mostly be for demonstration purposes:
+The model has three modes of running:
+1. Local mode: Reads the data within the existing folders. This is mostly for demonstration purposes:
 ```
 Rscript run_model.R <n-realisations> --local
 ```
-2. Remote mode: Read the data and parameters from the pipeline.
+2. Remote mode: Reads the data and parameters from the pipeline.
 ```
 Rscript run_model.R <n-realisations>
 ```
-3. Test mode: Run the model and just dump the parameters to files to be tested by the included test scripts.
+3. Test mode: Runs the model and just dumps the parameters to files to be tested by the included test scripts.
 ```
 Rscript run_model.R 1 --local --dump
 ```
