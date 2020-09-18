@@ -118,7 +118,7 @@ Parameters for the API interpretation of the model are read from TOML files whic
 
 `R0` is the distribution from which R0 values are drawn, it is a normal distribution with parameters for scale and location.
 
-[TOML](https://github.com/ScottishCovidResponse/covid-uk/blob/dev/SCRC/pipeline_data/R0/data.toml)
+`SCRC/pipeline_data/R0/<version>.toml`
 
 ### Seeding
 Seeding includes parameters used to seed the model, these include:
@@ -129,7 +129,7 @@ Seeding includes parameters used to seed the model, these include:
 - `seeding_min_start_day` the minimum day from which infection seeding starts.
 - `seeding_max_start_day` the latest point at which seeding of infection could start.
 
-[TOML](https://github.com/ScottishCovidResponse/covid-uk/blob/dev/SCRC/pipeline_data/seeding/data.toml)
+`SCRC/pipeline_data/seeding/<version>.toml`
 
 ### Time
 Simulation duration parameters:
@@ -138,7 +138,7 @@ Simulation duration parameters:
 - `end_day` end day for observation (usually `365`)
 - `start_date_posix` starting date in posix form.
 
-[TOML](https://github.com/ScottishCovidResponse/covid-uk/blob/dev/SCRC/pipeline_data/time/data.toml)
+`SCRC/pipeline_data/time/<version>.toml`
 
 ## Data File Structure
 
