@@ -212,7 +212,7 @@ Addendum - 28/5/20
 * dIa corresponds to dIs from the pre-print. dIs corresponds to dIc from the pre-print. The model is coded as in the pre-print if those two substitutions are made.
 
 ## Parameter Table
-**Likely Out of Date - See [Here](#api-parametersdistributions)**
+**Likely Out of Date**
 
 |**Parameter**|**Description**|**Value**|**Source**|**Comments**|
 |:---:|---|---|---|---|
